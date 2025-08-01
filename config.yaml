@@ -1,0 +1,10 @@
+apis:
+  - name: "Weather"
+    url: "https://api.open-meteo.com/v1/forecast?latitude=35.69&longitude=51.42&current_weather=true"
+    method: "GET"
+  - name: "IP Locator"
+    url: "https://api.ipify.org?format=json"
+    method: "GET"
+  - name: "Cat Fact"
+    url: "https://catfact.ninja/fact"
+    method: "GET"
